@@ -29,8 +29,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "Yodo1MasCore",
-            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.5/iOS/Pre/spm/Yodo1MasCore/Yodo1MasCore-5.0.0-beta.5.zip",
-            checksum: "df50f9e8a534a394df1f452d7a7f2d1b6f73b9152d8a55cbf6df0a1dea8331d6"
+            url: "https://mas-artifacts.yodo1.com/5.0.0-beta.6/iOS/Pre/spm/Yodo1MasCore/Yodo1MasCore-5.0.0-beta.6.zip",
+            checksum: "85b9caf6687c9acb1a8bf8b2f342056c19e86194e83343b11707d5d071baf503"
         ),
     ]
 )
